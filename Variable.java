@@ -14,6 +14,11 @@ public class Variable {
         System.out.println(isWorking);
         System.out.println(role);
 
+        char a ='A';
+        int X = a;
+        System.out.println(X);
+
     }
+    
     
 }
