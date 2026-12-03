@@ -16,9 +16,9 @@ public class Variable {
 
         char a ='A';
         int X = a;
-        System.out.println(X);
+        System.out.println(X); // ascii value of AS
 
     }
-    
+
     
 }
