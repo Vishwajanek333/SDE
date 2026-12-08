@@ -1,3 +1,4 @@
+package java_practical;
 import java.util.Scanner;
 public class Scanner_input {
     public static void main(String[] args){
