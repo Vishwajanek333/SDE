@@ -11,3 +11,18 @@ public class array_1 {
 
     }
 }
+
+class Main {
+     public static void main(String[] args){
+        int number[] = {10,20,30,40,50};
+
+        for(int i=0; i<number.length; i++){
+            System.out.println(number[i]);
+        }
+
+    }
+} 
+/*To run below program 
+1. compile : javac java_practical\DSA\Arrays\array_1.java
+2. run : java java_practical.DSA.Arrays.Main
+  */
