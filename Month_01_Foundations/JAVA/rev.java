@@ -1,4 +1,4 @@
-package java_practical;
+package JAVA;
 import java.util.Scanner;
 public class rev {
     public static void main(String[ ] args){

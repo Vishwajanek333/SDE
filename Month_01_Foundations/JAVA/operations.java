@@ -1,4 +1,4 @@
-package java_practical;
+package JAVA;
 public class operations {
     public static void main(String[] args){
         int a = 10;

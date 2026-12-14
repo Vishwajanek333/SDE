@@ -1,4 +1,4 @@
-package java_practical;
+package JAVA;
 public class Variable {
     public static void main(String[] args){
         int age = 23;
