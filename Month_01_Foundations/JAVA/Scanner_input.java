@@ -13,5 +13,7 @@ public class Scanner_input {
         System.out.println("name: " + name);
         System.out.println("age:" + age);
         System.out.println("salary:" + salary);
+        sc.close();
     }
+    
 }

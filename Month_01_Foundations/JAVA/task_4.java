@@ -6,5 +6,6 @@ public class task_4 {
         int num = sc.nextInt();
 
         System.out.println(num % 2==0 ? "even" : "odd");
+   sc.close();
     }    
 }

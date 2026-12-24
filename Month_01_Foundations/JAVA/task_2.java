@@ -9,7 +9,7 @@ public class task_2 {
     System.out.println("sub: " + (a-b));
     System.out.println("mul:" + (a*b));
     System.out.println("div: " + (a/b));
-
+sc.close();
     
 }
 }

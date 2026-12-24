@@ -8,6 +8,7 @@ public class task_3 {
         double salary = sc.nextDouble();
 
         System.out.println(salary *12);
+        sc.close();
     }
     
 }

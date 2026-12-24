@@ -20,7 +20,7 @@ public class Stude_Swtich{
             }
 
         }
+        sc.close();
     }
-    
 
 }

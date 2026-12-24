@@ -18,6 +18,7 @@ public class task_1 {
     System.out.println("age :" + age);
     System.out.println("city :" + city);
     System.out.println("float value :" + f);
+    sc.close();
     }
 
     
