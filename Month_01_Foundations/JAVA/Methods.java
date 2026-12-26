@@ -45,4 +45,21 @@ class Methods_2{
             System.out.println(result);
         }
     }
+class employee{
+    String employeeName = "Vishwa J";
+    static String company ="AMAZON";
+
+    String display(){
+        System.out.println(employeeName);
+        System.out.println(company);
+        return employeeName;
+    }
+    public static void main(String[] args) {
+    employee emp = new employee();
+    emp.display();
+
+
+    }
+}
+
 
